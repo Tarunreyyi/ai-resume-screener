@@ -146,11 +146,11 @@ The default dataset at `data/raw/ai_resume_dataset_2025.csv` uses the following 
 
 > Drop your app screenshots in a `screenshots/` folder and update the paths below.
 
-- **Candidate Ranking Dashboard**  
-  `![Candidate Ranking Dashboard](screenshots/ranking_dashboard.png)`
+-### Candidate Ranking Dashboard
+[screenshots/ranking_dashboard.png]
 
-- **PDF Resume Upload & Match Breakdown**  
-  `![PDF Resume Evaluation](screenshots/pdf_resume_match.png)`
+### PDF Resume Upload & Match Breakdown
+[screenshots/pdf_resume_match.png]
 
 ---
 
