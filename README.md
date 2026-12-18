@@ -145,10 +145,10 @@ The default dataset at `data/raw/ai_resume_dataset_2025.csv` uses the following 
 ## 📸 Screenshots
 
 ### Candidate Ranking Dashboard
-[screenshots/ranking_dashboard.png]
+<img src="screenshots/ranking_dashboard.png" alt="Candidate Ranking Dashboard" width="100%">
 
 ### PDF Resume Upload & Match Breakdown
-[screenshots/pdf_resume_match.png]
+<img src="screenshots/pdf_resume_match.png" alt="PDF Resume Evaluation" width="100%">
 ## 💡 What I Learned & Future Improvements
 
 ### What I Learned
