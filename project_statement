@@ -75,11 +75,12 @@ To build this project, you need:
 - Cosine Similarity  
 - Score calculation and ranking logic  
 
-🟢 5. Libraries You Should Know
+🟢 5. Libraries Used
 - pandas  
 - scikit-learn  
 - numpy  
-- nltk  
+- joblib  
+- PyPDF2  
 - streamlit  
 
 🟢 6. Basic UI Knowledge

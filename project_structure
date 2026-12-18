@@ -38,14 +38,21 @@ ai_resume_screener/
 │   │   # Calculate final score
 │   │
 │   ├── similarity.py
-│   │   # Cosine similarity between skills and job role
+│   │   # Cosine similarity between skills and job role / custom JD
 │   │
-│   └── ranking.py
-│       # Sort candidates
-│       # Assign ranks
+│   ├── ranking.py
+│   │   # Sort candidates
+│   │   # Assign ranks
+│   │
+│   └── resume_parser.py
+│       # Extract text from uploaded PDF resumes
 │
 ├── models/
-│   └── tfidf_vectorizer.pkl
+│   ├── tfidf_vectorizer.pkl
+│   └── minmax_scaler.pkl
+│
+├── tests/
+│   └── test_pipeline.py
 │
 ├── utils/
 │   ├── __init__.py

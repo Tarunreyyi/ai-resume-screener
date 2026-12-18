@@ -100,8 +100,9 @@ MAIN FILE:
 MODULE USED:
     - modules/feature_engineering.py
 
-MODEL SAVED:
+MODELS SAVED:
     - models/tfidf_vectorizer.pkl
+    - models/minmax_scaler.pkl
 
 WHAT THIS STEP DOES:
     - Converts all resume features into numbers
